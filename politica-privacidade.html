@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Conta de Boteco</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #8B6F47;
+            border-bottom: 3px solid #8B6F47;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #8B6F47;
+            margin-top: 30px;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .contact {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidade</h1>
+        <p class="last-updated"><strong>Última atualização:</strong> <span id="date"></span></p>
+        
+        <p>Esta Política de Privacidade descreve como o aplicativo <strong>Conta de Boteco</strong> ("nós", "nosso" ou "aplicativo") coleta, usa e protege suas informações quando você utiliza nosso serviço.</p>
+
+        <h2>1. Informações que Coletamos</h2>
+        
+        <h3>1.1. Informações Fornecidas por Você</h3>
+        <ul>
+            <li><strong>Fotos de Contas:</strong> O aplicativo solicita acesso à sua câmera e galeria para capturar ou selecionar fotos de contas de restaurantes, bares ou supermercados. Essas fotos são processadas localmente no seu dispositivo e enviadas para análise via inteligência artificial.</li>
+            <li><strong>Preferências do Usuário:</strong> Armazenamos localmente no seu dispositivo suas preferências de configuração (idioma, tema, etc.) usando armazenamento local seguro.</li>
+        </ul>
+
+        <h3>1.2. Informações Coletadas Automaticamente</h3>
+        <ul>
+            <li><strong>Dados de Uso:</strong> Utilizamos o Google Analytics (Firebase) para coletar informações anônimas sobre como você usa o aplicativo, incluindo:
+                <ul>
+                    <li>Eventos de uso do aplicativo (ex: análise de imagem realizada)</li>
+                    <li>Informações técnicas do dispositivo (tipo de dispositivo, versão do sistema operacional)</li>
+                    <li>Informações de desempenho do aplicativo</li>
+                </ul>
+            </li>
+            <li><strong>Dados de Publicidade:</strong> Utilizamos o Google AdMob para exibir anúncios. O AdMob pode coletar informações sobre seus interesses para personalizar anúncios, conforme descrito na <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>.</li>
+        </ul>
+
+        <h2>2. Como Usamos Suas Informações</h2>
+        
+        <h3>2.1. Processamento de Imagens</h3>
+        <ul>
+            <li>As fotos de contas que você captura ou seleciona são enviadas para o serviço OpenAI (GPT-4 Vision) através de nossa infraestrutura segura (Vercel) para análise e extração de itens e valores.</li>
+            <li>As imagens são processadas apenas para identificar itens e preços nas contas. Não armazenamos as imagens após o processamento.</li>
+            <li>Os dados extraídos (itens, preços) são processados localmente no seu dispositivo e não são enviados para nossos servidores.</li>
+        </ul>
+
+        <h3>2.2. Melhorias do Aplicativo</h3>
+        <ul>
+            <li>Utilizamos dados de uso coletados via Google Analytics para entender como os usuários interagem com o aplicativo e melhorar nossa funcionalidade.</li>
+            <li>Esses dados são agregados e anonimizados, não identificando usuários individuais.</li>
+        </ul>
+
+        <h3>2.3. Publicidade</h3>
+        <ul>
+            <li>Utilizamos o Google AdMob para exibir anúncios no aplicativo.</li>
+            <li>Os anúncios podem ser personalizados com base em seus interesses, conforme determinado pelo Google.</li>
+        </ul>
+
+        <h2>3. Compartilhamento de Informações</h2>
+        
+        <p>Compartilhamos suas informações apenas nas seguintes situações:</p>
+        
+        <ul>
+            <li><strong>OpenAI:</strong> As imagens de contas são enviadas para a OpenAI (GPT-4 Vision) exclusivamente para análise e extração de dados. A OpenAI processa as imagens conforme sua <a href="https://openai.com/policies/privacy-policy" target="_blank">Política de Privacidade</a>.</li>
+            <li><strong>Google Analytics (Firebase):</strong> Dados de uso anonimizados são compartilhados com o Google Analytics para análise de comportamento do aplicativo.</li>
+            <li><strong>Google AdMob:</strong> Informações podem ser compartilhadas com o Google AdMob para exibição de anúncios personalizados.</li>
+            <li><strong>Requisitos Legais:</strong> Podemos divulgar informações se exigido por lei ou em resposta a solicitações legais válidas.</li>
+        </ul>
+
+        <h2>4. Permissões do Aplicativo</h2>
+        
+        <p>O aplicativo solicita as seguintes permissões:</p>
+        
+        <ul>
+            <li><strong>Câmera:</strong> Para capturar fotos de contas diretamente pelo aplicativo.</li>
+            <li><strong>Galeria/Fotos:</strong> Para selecionar fotos de contas existentes na sua galeria e para salvar fotos capturadas pela câmera.</li>
+            <li><strong>Armazenamento:</strong> Para salvar preferências do usuário localmente no dispositivo.</li>
+        </ul>
+
+        <p>Todas as permissões são solicitadas apenas quando necessárias e você pode revogá-las a qualquer momento nas configurações do seu dispositivo.</p>
+
+        <h2>5. Segurança dos Dados</h2>
+        
+        <ul>
+            <li>As imagens são transmitidas usando conexões HTTPS seguras.</li>
+            <li>Não armazenamos imagens de contas em nossos servidores após o processamento.</li>
+            <li>As preferências do usuário são armazenadas localmente no dispositivo usando armazenamento seguro.</li>
+            <li>Utilizamos infraestrutura segura (Vercel) para proteger a comunicação entre o aplicativo e os serviços de análise.</li>
+        </ul>
+
+        <h2>6. Retenção de Dados</h2>
+        
+        <ul>
+            <li><strong>Imagens:</strong> As imagens de contas não são armazenadas em nossos servidores. São processadas e descartadas imediatamente após a análise.</li>
+            <li><strong>Dados de Uso:</strong> Dados coletados via Google Analytics são retidos conforme a política do Google Analytics.</li>
+            <li><strong>Preferências:</strong> As preferências do usuário são armazenadas localmente no dispositivo e podem ser excluídas desinstalando o aplicativo.</li>
+        </ul>
+
+        <h2>7. Seus Direitos</h2>
+        
+        <p>Você tem os seguintes direitos:</p>
+        
+        <ul>
+            <li><strong>Acesso:</strong> Você pode solicitar informações sobre os dados que coletamos sobre você.</li>
+            <li><strong>Exclusão:</strong> Você pode desinstalar o aplicativo a qualquer momento, o que removerá todos os dados locais armazenados no dispositivo.</li>
+            <li><strong>Revogação de Permissões:</strong> Você pode revogar permissões de câmera e galeria nas configurações do seu dispositivo.</li>
+            <li><strong>Controle de Anúncios:</strong> Você pode gerenciar preferências de anúncios através das configurações do Google AdMob.</li>
+        </ul>
+
+        <h2>8. Privacidade de Menores</h2>
+        
+        <p>Nosso aplicativo não coleta intencionalmente informações de menores de 13 anos. Se você é pai ou responsável e acredita que seu filho nos forneceu informações pessoais, entre em contato conosco para que possamos remover essas informações.</p>
+
+        <h2>9. Alterações nesta Política de Privacidade</h2>
+        
+        <p>Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página e atualizando a data de "Última atualização" no topo desta política.</p>
+
+        <h2>10. Links para Políticas de Terceiros</h2>
+        
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a></li>
+            <li><a href="https://openai.com/policies/privacy-policy" target="_blank">Política de Privacidade da OpenAI</a></li>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank">Política de Publicidade do Google</a></li>
+        </ul>
+
+        <div class="contact">
+            <h2>11. Contato</h2>
+            <p>Se você tiver dúvidas sobre esta Política de Privacidade, entre em contato conosco:</p>
+            <p><strong>Desenvolvedor:</strong> Zero Apps<br>
+            <strong>Email:</strong> marcoantjr@gmail.com</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('date').textContent = new Date().toLocaleDateString('pt-BR', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+    </script>
+</body>
+</html>
